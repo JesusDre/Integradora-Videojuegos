@@ -25,4 +25,4 @@ MonoBehaviour:
   ammoLimit: 99
   ammoSharesLimitWith: {fileID: 11400000, guid: 81b82ca06f20737979e7284467e6b8b5, type: 2}
   worldPrefab: {fileID: 0}
-  model: {fileID: 919132149155446097, guid: 21eb7b1f17bc68f4a813ec347bda8c82, type: 3}
+  model: {fileID: 919132149155446097, guid: c1d5c7f19210f08ea878eaffea9cb480, type: 3}

@@ -7,8 +7,8 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
-      name: Obsidiana
-    second: {fileID: 2100000, guid: efbee848e3bdd341e9776cb646cc532f, type: 2}
+      name: M_Meshy_obsidiana
+    second: {fileID: 2100000, guid: 9ed598395e88b9e149d7f7b85cd0c7e5, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

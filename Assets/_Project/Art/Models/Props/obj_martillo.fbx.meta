@@ -7,13 +7,8 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
-      name: JugueteAmarillo
-    second: {fileID: 2100000, guid: 4d24c67db5bac7f849e16603d83bd7c5, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: JugueteRojo
-    second: {fileID: 2100000, guid: 90b56ec4ac36d0790803a24700ac20ed, type: 2}
+      name: M_Meshy_chipote
+    second: {fileID: 2100000, guid: 4d289e6642f996aa0a74cc0864fdc3b1, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

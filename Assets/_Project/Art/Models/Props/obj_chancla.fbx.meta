@@ -7,13 +7,8 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
-      name: Correa
-    second: {fileID: 2100000, guid: 8d3772db4b14e6d92b9138929b1ad11c, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Hule
-    second: {fileID: 2100000, guid: cf609a7f0351624a9b9424609fe383b6, type: 2}
+      name: M_Meshy_chancla
+    second: {fileID: 2100000, guid: 081c19a8edd7f5c599ccf49beed383d7, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

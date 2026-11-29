@@ -2064,6 +2064,30 @@ La risa de las muñecas se escribió sonido por sonido (duración y tono), con l
 | ¿Por qué no se estiran en las paredes largas? | Porque `WorldUVBaker` les da UV medidos en metros. Si un muro mide el doble, la textura se repite el doble de veces. |
 | ¿Qué es un mapa de normales? | Una imagen que le dice a la luz hacia dónde apunta cada punto de la superficie. Así una pared plana parece tener juntas y relieve sin agregar polígonos. |
 
+#### Props, items y armas de Meshy (#202)
+
+**Qué cambió.** 17 objetos que se habían hecho en Blender por script, más la trajinera, ahora son modelos de **Meshy** (imagen → 3D, modo *Smart Topology*, ~1,500 caras, textura *Meshy N1* de solo color): agua bendita, molotov, copal, moneda, caja de balas, muñeca (objeto clave), obsidiana, costal de sal, veladora, venda, virotes, pistola, metralleta, chancla, martillo chillón y cruz. Los cartuchos de escopeta tenían el modelo del costal de sal; ahora tienen su propia caja (`obj_cartuchos`). Las fuentes están en `Tools/Modelos/Meshy/`.
+
+![Chancla, cruz, martillo y metralleta en la mano](img/ui/armas_meshy.png)
+
+**Cómo se hizo sin tocar prefab por prefab.** Cada modelo viejo (`obj_*.fbx`) lo usan muchas cosas a la vez: el item del inventario (`ITM_*`, campo `model`), lo que se lanza o se coloca (`PF_FrascoAguaBendita`, `PF_VeladoraColocada`…), el arma en la mano (`PF_Vista_*`) y los niveles (monedas, muñecas, obsidiana, veladoras, la trajinera). `Tools/Blender/props_meshy.py` escribe el modelo nuevo **dentro del FBX viejo**:
+1. lo pone en el **marco del modelo anterior**: los que están de pie (botellas, vela, cruz…) se ajustan a la misma altura y se paran en el mismo piso; los alargados (pistola, metralleta, virotes, martillo, trajinera) se giran para que su eje largo coincida y el extremo correcto (la empuñadura, la cabeza del martillo) quede del mismo lado; las cajas y la venda se ajustan a su medida mayor;
+2. le deja **el mismo nombre de objeto y de malla**. Unity identifica las piezas de un FBX por su nombre, así que todas las referencias siguen apuntando a "la misma" malla y se actualizan solas.
+
+En Unity, cada FBX tomó su textura (`Art/Textures/Meshy/T_*.png`, 512 px, filtro Point) y un material URP Lit (`Art/Materials/Meshy/M_*.mat`).
+
+**Detalles.**
+- **Aros sueltos:** la chancla y el martillo venían con un aro delgado alrededor (un defecto de la generación). El script borra las piezas sueltas planas que son huecas, que ocupan casi todo el modelo a lo largo y a lo ancho, o que están lejos de su centro; y en el martillo, además, las caras de un plano que quedan fuera de su silueta. Solo se aplica a esos dos: en una caja o un costal las paredes delgadas son parte del objeto.
+- **Chancla en el puño:** tomada del talón dentro del puño cerrado, con la punta hacia arriba y la tira hacia el Padre (`PF_Vista_Chancla`). **Cruz:** al 70 % (la nueva tiene brazos anchos) y con algo de brillo metálico para que la linterna la haga ver plateada.
+- **Para repetirlo:** el script toma como marco el FBX que esté en el disco, así que antes de volver a correrlo hay que regresar los `obj_*.fbx` a su versión anterior con git (o pasarle solo el nombre del modelo a rehacer: `-- chancla`).
+
+**Prueba (Play Mode, `I1_Xochimilco`).** Se equiparon pistola, metralleta, chancla, martillo y cruz y se vieron en su lugar en la mano. Sin errores.
+
+| Pregunta | Respuesta |
+|---|---|
+| ¿Por qué no se cambió cada prefab a mano? | Porque cada objeto se usa en 3–6 lugares; cambiar el contenido del FBX conservando nombres actualiza todos a la vez y no se olvida ninguno. |
+| ¿Qué es "Smart Topology"? | Un modo de Meshy que genera mallas limpias y ligeras pensadas para juegos, en vez de mallas muy densas para imprimir. |
+
 #### Texturas tipo PS1 para objetos y escenarios (#194)
 
 **Qué cambió.** Los objetos y escenarios hechos en Blender por script (trajinera, choza, carreta, pozo, barriles, cruz, veladora, armas que no se cambiaron, etc.: 47 modelos) solo tenían colores planos. Ahora tienen textura estilo PlayStation 1: veta en la madera, grietas en la piedra, rayones en el metal, tejido en la tela, hojas y paja en lo vegetal, pintura descarapelada en lo pintado y mugre suave en lo demás.
