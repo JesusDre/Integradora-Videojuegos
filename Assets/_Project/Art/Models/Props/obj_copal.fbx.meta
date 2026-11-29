@@ -7,13 +7,8 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
-      name: Barro
-    second: {fileID: 2100000, guid: bedd8e211a72a4e2db109d45dcb49068, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Copal
-    second: {fileID: 2100000, guid: e939accf13ee3009aa53ec4a6816a8fd, type: 2}
+      name: M_Meshy_copal
+    second: {fileID: 2100000, guid: c7ca2f11821ef41539cda96bcedff5fd, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

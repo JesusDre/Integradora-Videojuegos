@@ -7,13 +7,8 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
-      name: Cera
-    second: {fileID: 2100000, guid: 893f725dc713a0a50bd48e062798a255, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Mango
-    second: {fileID: 2100000, guid: 22688e591afabb595b5afdde73ee27c4, type: 2}
+      name: M_Meshy_vela
+    second: {fileID: 2100000, guid: a427b7765e4f4cb128b4c359073b7dbf, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
