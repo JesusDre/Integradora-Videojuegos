@@ -2088,6 +2088,25 @@ En Unity, cada FBX tomó su textura (`Art/Textures/Meshy/T_*.png`, 512 px, filtr
 | ¿Por qué no se cambió cada prefab a mano? | Porque cada objeto se usa en 3–6 lugares; cambiar el contenido del FBX conservando nombres actualiza todos a la vez y no se olvida ninguno. |
 | ¿Qué es "Smart Topology"? | Un modo de Meshy que genera mallas limpias y ligeras pensadas para juegos, en vez de mallas muy densas para imprimir. |
 
+#### Prueba completa del juego (#208)
+
+Después de cambiar todos los modelos, el HUD y los menús, se recorrió el juego entero en Play Mode, manejándolo desde código con las mismas funciones que usa el jugador (`Interact` de ofrendas, ancla y veladoras; el `Finish()` del ritual en vez de esperar sus 60 s; daño bendito al Charro; entrar a la zona de `LevelExit`), con el Padre curado en cada paso:
+
+| Tramo | Resultado |
+|---|---|
+| Menú → Nueva partida → Xochimilco | La entrada al Padre y la carga funcionaron |
+| Xochimilco | Ofrendas 3/3, veladoras 3/3, ritual completo, salida, pantalla de victoria → hacienda |
+| Hacienda | Monedas 3/3, Charro derrotado con daño bendito, huida activada, salida, victoria → convento |
+| Convento | Ofrendas 3/3, veladoras 3/3, ritual completo (Tzitzimime en forma final), salida, "¡La Tzitzimime ha sido sellada!" → menú en Créditos |
+| Derrota | Morir mostró la pantalla de derrota; Reintentar devolvió al Padre con 100 de vida |
+| Pausa | Pausa (tiempo en 0), Continuar, Reiniciar y Salir al menú funcionaron |
+
+**Consola sin errores ni excepciones en todo el recorrido.** Lo que esta prueba no cubre (y queda para el playtest con teclado y mouse): la dificultad real de cada pelea, las 60 s del ritual con las hordas, y el build de Windows (#58).
+
+Los **créditos** ahora nombran también las herramientas de los modelos: TRELLIS (Microsoft, MIT), Meshy, Mixamo (Adobe) y Gemini para las imágenes de referencia.
+
+![Victoria final y créditos](img/ui/prueba_completa.png)
+
 #### Interfaz y HUD de terror, armas de una mano como la pistola, susto del Charro (#206)
 
 ![HUD de terror y el nuevo susto del Charro](img/ui/hud_terror.png)

@@ -1324,7 +1324,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4283739611
+    rgba: 4279046840
   m_fontColor: {r: 0.72, g: 0.07, b: 0.05, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -3967,8 +3967,10 @@ MonoBehaviour:
     Manuel Chavez Arredondo\nAlison Larissa Mart\xEDnez Aguilar\nHanna Romybsi P\xE9rez
     Caspeta\nLuis David Rojas Vargas\nNadia Yuridia Salinas Cervantes\nJesus Juarez
     Perez\n\n<b>Herramientas</b>\nUnity 6 (URP) \xB7 Blender con scripts propios
-    \xB7 Fuente Liberation Sans (SIL OFL 1.1)\n\nInspirado en las leyendas de la
-    Llorona, el Charro Negro y las tzitzimime.\nSe respetan sus leyendas; no se parodian."
+    \xB7 Fuente Liberation Sans (SIL OFL 1.1)\nModelos: TRELLIS (Microsoft, MIT)
+    y Meshy \xB7 Esqueletos y animaciones: Mixamo (Adobe)\nIm\xE1genes de referencia:
+    Gemini (Google)\n\nInspirado en las leyendas de la Llorona, el Charro Negro y
+    las tzitzimime.\nSe respetan sus leyendas; no se parodian."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -4958,7 +4960,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4283739611
+    rgba: 4279046840
   m_fontColor: {r: 0.72, g: 0.07, b: 0.05, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
