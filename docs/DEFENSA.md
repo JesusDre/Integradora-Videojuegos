@@ -2088,6 +2088,20 @@ En Unity, cada FBX tomó su textura (`Art/Textures/Meshy/T_*.png`, 512 px, filtr
 | ¿Por qué no se cambió cada prefab a mano? | Porque cada objeto se usa en 3–6 lugares; cambiar el contenido del FBX conservando nombres actualiza todos a la vez y no se olvida ninguno. |
 | ¿Qué es "Smart Topology"? | Un modo de Meshy que genera mallas limpias y ligeras pensadas para juegos, en vez de mallas muy densas para imprimir. |
 
+#### Interfaz y HUD de terror, armas de una mano como la pistola, susto del Charro (#206)
+
+![HUD de terror y el nuevo susto del Charro](img/ui/hud_terror.png)
+
+- **Armas de una mano (machete, chancla, cruz, martillo):** ya no se ven a la altura de la mano escondida, sino abajo a la derecha, donde se ve la pistola. Se midió en Play Mode el centro de la pistola en el espacio de la cámara y cada arma se movió (dentro de su `PF_Vista_*`) para que su centro caiga ahí. Siguen colgando del hueso de la mano, así que el golpe se sigue animando.
+- **`UiTheme`** (menú *Ánimas → Aplicar estilo de terror a la interfaz*, `Scripts/Editor`): da al HUD y a los menús (pausa, muerte, victoria, opciones, avisos) los colores de la portada:
+  - cambia la paleta vieja color por color: el dorado de teclas y botones → rojo sangre; el blanco frío → hueso; los paneles grises → negro rojizo; los botones dorados → rojo oscuro con letra hueso;
+  - los títulos grandes en rojo y espaciados, como el título del juego;
+  - un borde rojo oscuro (componente `Outline`) en barras y espacios, con fondos casi opacos (un `Outline` dibuja copias de la imagen detrás; con un fondo transparente se verían como relleno rojo);
+  - los colores que ponen los scripts al jugar: la vida en rojo sangre (parpadea más brillante cuando queda poca), la resistencia en color hueso, el espacio seleccionado en rojo;
+  - una viñeta oscura permanente detrás de todo el HUD (`Vineta_Terror`).
+  Los colores que no son de la paleta vieja (iconos, el azul del ritual, el papel de las notas) no se tocan.
+- **Susto del Charro:** se volvió a capturar con su modelo nuevo (calavera con ojos rojos) y se trató con `procesar_sustos.py`. Ya todas las pantallas de susto usan los modelos nuevos.
+
 #### Arreglos del playtest: mano, objetos en el suelo, arañas, valla y antorchas (#204)
 
 ![Machete con la mano izquierda visible, antorcha de pie y araña grande](img/ui/arreglos_visuales.png)
