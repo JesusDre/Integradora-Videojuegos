@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="780" viewBox="0 0 1180 780" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15">
+<defs><marker id="head" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#333333"/></marker></defs>
+<rect width="1180" height="780" fill="#FFFFFF"/>
+<rect x="15" y="15" width="370" height="226" rx="6" fill="#FAFAF8" stroke="#9A9A9A" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="27" y="33" font-weight="600" fill="#5A5A5A" font-size="13" letter-spacing="0.6">DISEÑO Y GESTIÓN</text>
+<rect x="403" y="15" width="370" height="288" rx="6" fill="#FAFAF8" stroke="#9A9A9A" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="415" y="33" font-weight="600" fill="#5A5A5A" font-size="13" letter-spacing="0.6">PROGRAMACIÓN</text>
+<rect x="791" y="15" width="370" height="350" rx="6" fill="#FAFAF8" stroke="#9A9A9A" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="803" y="33" font-weight="600" fill="#5A5A5A" font-size="13" letter-spacing="0.6">MODELOS 3D Y ANIMACIÓN</text>
+<rect x="15" y="385" width="370" height="226" rx="6" fill="#FAFAF8" stroke="#9A9A9A" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="27" y="403" font-weight="600" fill="#5A5A5A" font-size="13" letter-spacing="0.6">TEXTURAS E INTERFAZ</text>
+<rect x="403" y="385" width="370" height="350" rx="6" fill="#FAFAF8" stroke="#9A9A9A" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="415" y="403" font-weight="600" fill="#5A5A5A" font-size="13" letter-spacing="0.6">AUDIO</text>
+<rect x="791" y="385" width="370" height="288" rx="6" fill="#FAFAF8" stroke="#9A9A9A" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="803" y="403" font-weight="600" fill="#5A5A5A" font-size="13" letter-spacing="0.6">PRUEBAS Y ENTREGA</text>
+<rect x="35.0" y="55.0" width="330.0" height="54.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="200.0" y="71.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">GitHub</text>
+<text x="200.0" y="92.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">issues, sprints y pull requests</text>
+<rect x="35.0" y="117.0" width="330.0" height="54.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="200.0" y="133.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">Git + Git LFS</text>
+<text x="200.0" y="154.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">historial y archivos pesados</text>
+<rect x="35.0" y="179.0" width="330.0" height="54.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="200.0" y="195.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">Markdown</text>
+<text x="200.0" y="216.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">GDD, rúbrica y esta defensa</text>
+<rect x="423.0" y="55.0" width="330.0" height="54.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="588.0" y="71.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">Unity 6.3 LTS + URP</text>
+<text x="588.0" y="92.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">motor y gráficos</text>
+<rect x="423.0" y="117.0" width="330.0" height="54.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="588.0" y="133.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">C#</text>
+<text x="588.0" y="154.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">lenguaje de los scripts</text>
+<rect x="423.0" y="179.0" width="330.0" height="54.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="588.0" y="195.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">Claude Code</text>
+<text x="588.0" y="216.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">IA que programa y explica</text>
+<rect x="423.0" y="241.0" width="330.0" height="54.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="588.0" y="257.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">Unity CLI</text>
+<text x="588.0" y="278.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">controla el Editor</text>
+<rect x="811.0" y="55.0" width="330.0" height="54.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="976.0" y="71.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">Gemini</text>
+<text x="976.0" y="92.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">imágenes de referencia</text>
+<rect x="811.0" y="117.0" width="330.0" height="54.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="976.0" y="133.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">TRELLIS y Meshy</text>
+<text x="976.0" y="154.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">imagen → modelo 3D</text>
+<rect x="811.0" y="179.0" width="330.0" height="54.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="976.0" y="195.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">Blender + Python</text>
+<text x="976.0" y="216.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">limpieza y modelos por código</text>
+<rect x="811.0" y="241.0" width="330.0" height="54.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="976.0" y="257.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">Mixamo</text>
+<text x="976.0" y="278.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">esqueleto y animaciones</text>
+<rect x="811.0" y="303.0" width="330.0" height="54.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="976.0" y="319.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">ProBuilder</text>
+<text x="976.0" y="340.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">niveles dentro de Unity</text>
+<rect x="35.0" y="425.0" width="330.0" height="54.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="200.0" y="441.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">Python + Pillow</text>
+<text x="200.0" y="462.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">texturas PS1 e íconos</text>
+<rect x="35.0" y="487.0" width="330.0" height="54.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="200.0" y="503.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">Unity UI + TextMeshPro</text>
+<text x="200.0" y="524.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">menús y HUD</text>
+<rect x="35.0" y="549.0" width="330.0" height="54.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="200.0" y="565.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">Post-procesado URP</text>
+<text x="200.0" y="586.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">niebla, viñeta y color</text>
+<rect x="423.0" y="425.0" width="330.0" height="54.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="588.0" y="441.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">Python + NumPy</text>
+<text x="588.0" y="462.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">síntesis de sonidos</text>
+<rect x="423.0" y="487.0" width="330.0" height="54.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="588.0" y="503.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">espeak-ng + MBROLA</text>
+<text x="588.0" y="524.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">voces sintetizadas</text>
+<rect x="423.0" y="549.0" width="330.0" height="54.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="588.0" y="565.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">ffmpeg</text>
+<text x="588.0" y="586.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">conversión de audio</text>
+<rect x="423.0" y="611.0" width="330.0" height="54.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="588.0" y="627.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">ElevenLabs (opcional)</text>
+<text x="588.0" y="648.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">sonidos con IA</text>
+<rect x="423.0" y="673.0" width="330.0" height="54.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="588.0" y="689.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">AudioMixer de Unity</text>
+<text x="588.0" y="710.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">volúmenes por categoría</text>
+<rect x="811.0" y="425.0" width="330.0" height="54.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="976.0" y="441.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">Play Mode</text>
+<text x="976.0" y="462.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">probar cada cambio</text>
+<rect x="811.0" y="487.0" width="330.0" height="54.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="976.0" y="503.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">Escenas de prueba</text>
+<text x="976.0" y="524.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">EnemyArena y otras</text>
+<rect x="811.0" y="549.0" width="330.0" height="54.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="976.0" y="565.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">Build de Windows</text>
+<text x="976.0" y="586.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">el ejecutable final</text>
+<rect x="811.0" y="611.0" width="330.0" height="54.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="976.0" y="627.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">BuildBenchmark</text>
+<text x="976.0" y="648.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">mide los FPS</text>
+</svg>

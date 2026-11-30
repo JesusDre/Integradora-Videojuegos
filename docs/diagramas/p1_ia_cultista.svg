@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15">
+<defs><marker id="head" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#333333"/></marker></defs>
+<rect width="1000" height="360" fill="#FFFFFF"/>
+<path d="M 187.7 80.0 L 374.0 80.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 566.0 66.0 L 728.0 66.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 728.0 94.0 L 566.0 94.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 435.0 110.0 L 435.0 240.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 505.0 240.0 L 505.0 110.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 414.5 270.0 L 171.4 270.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 120.0 240.0 L 120.0 110.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 820.0 110.0 L 820.0 240.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<rect x="52.3" y="50.0" width="135.3" height="60.0" rx="18" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="120.0" y="69.5" font-weight="600" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">Patrulla</text>
+<text x="120.0" y="90.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">sigue su ruta</text>
+<rect x="374.0" y="50.0" width="192.0" height="60.0" rx="18" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="470.0" y="69.5" font-weight="600" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">Persigue</text>
+<text x="470.0" y="90.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">corre hacia el Padre</text>
+<rect x="728.0" y="50.0" width="183.9" height="60.0" rx="18" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="820.0" y="69.5" font-weight="600" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">Ataca</text>
+<text x="820.0" y="90.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">machete, 10 de daño</text>
+<rect x="414.5" y="240.0" width="111.0" height="60.0" rx="18" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="470.0" y="259.5" font-weight="600" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">Busca</text>
+<text x="470.0" y="280.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">hasta 10 s</text>
+<rect x="68.6" y="240.0" width="102.9" height="60.0" rx="18" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="120.0" y="259.5" font-weight="600" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">Regresa</text>
+<text x="120.0" y="280.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">a su ruta</text>
+<rect x="756.4" y="240.0" width="127.2" height="60.0" rx="4" fill="#F7E4E1" stroke="#8E1B12" stroke-width="1.6"/>
+<text x="820.0" y="259.5" font-weight="600" fill="#3B0A06" text-anchor="middle" dominant-baseline="central">Muere</text>
+<text x="820.0" y="280.5" font-weight="400" fill="#3B0A06" text-anchor="middle" dominant-baseline="central">suelta botín</text>
+<rect x="231.7" y="50.5" width="108.6" height="23.0" fill="#FFFFFF" stroke="none"/>
+<text x="286.0" y="62.0" font-size="13" fill="#444444" font-style="italic" text-anchor="middle" dominant-baseline="central">lo ve o lo oye</text>
+<rect x="604.5" y="38.5" width="81.0" height="23.0" fill="#FFFFFF" stroke="none"/>
+<text x="645.0" y="50.0" font-size="13" fill="#444444" font-style="italic" text-anchor="middle" dominant-baseline="central">lo alcanza</text>
+<rect x="611.4" y="98.5" width="67.2" height="23.0" fill="#FFFFFF" stroke="none"/>
+<text x="645.0" y="110.0" font-size="13" fill="#444444" font-style="italic" text-anchor="middle" dominant-baseline="central">se aleja</text>
+<rect x="337.9" y="155.0" width="74.1" height="40.0" fill="#FFFFFF" stroke="none"/>
+<text x="375.0" y="166.5" font-size="13" fill="#444444" font-style="italic" text-anchor="middle" dominant-baseline="central">lo pierde</text>
+<text x="375.0" y="183.5" font-size="13" fill="#444444" font-style="italic" text-anchor="middle" dominant-baseline="central">de vista</text>
+<rect x="528.0" y="155.0" width="74.1" height="40.0" fill="#FFFFFF" stroke="none"/>
+<text x="565.0" y="166.5" font-size="13" fill="#444444" font-style="italic" text-anchor="middle" dominant-baseline="central">lo vuelve</text>
+<text x="565.0" y="183.5" font-size="13" fill="#444444" font-style="italic" text-anchor="middle" dominant-baseline="central">a ver</text>
+<rect x="238.7" y="258.5" width="108.6" height="23.0" fill="#FFFFFF" stroke="none"/>
+<text x="293.0" y="270.0" font-size="13" fill="#444444" font-style="italic" text-anchor="middle" dominant-baseline="central">no lo encontró</text>
+<rect x="783.0" y="163.5" width="74.1" height="23.0" fill="#FFFFFF" stroke="none"/>
+<text x="820.0" y="175.0" font-size="13" fill="#444444" font-style="italic" text-anchor="middle" dominant-baseline="central">vida en 0</text>
+</svg>

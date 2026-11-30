@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1230" height="410" viewBox="0 0 1230 410" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15">
+<defs><marker id="head" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#333333"/></marker></defs>
+<rect width="1230" height="410" fill="#FFFFFF"/>
+<path d="M 180.0 70.0 L 202.5 70.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 427.5 70.0 L 462.5 70.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 687.5 70.0 L 722.5 70.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 947.5 70.0 L 982.5 70.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 180.0 205.0 L 202.5 205.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 427.5 205.0 L 462.5 205.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 687.5 205.0 L 722.5 205.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 947.5 205.0 L 982.5 205.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 180.0 340.0 L 202.5 340.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 427.5 340.0 L 462.5 340.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 687.5 340.0 L 722.5 340.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 947.5 340.0 L 982.5 340.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<rect x="10.0" y="20.0" width="170.0" height="100.0" rx="4" fill="#F7E4E1" stroke="#8E1B12" stroke-width="1.6"/>
+<text x="95.0" y="59.5" font-weight="600" fill="#3B0A06" text-anchor="middle" dominant-baseline="central">La Llorona</text>
+<text x="95.0" y="80.5" font-weight="400" fill="#3B0A06" text-anchor="middle" dominant-baseline="central">Xochimilco</text>
+<rect x="202.5" y="20.0" width="225.0" height="100.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="315.0" y="49.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">Acecho</text>
+<text x="315.0" y="70.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">recorre los canales;</text>
+<text x="315.0" y="91.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">su llanto la delata</text>
+<rect x="462.5" y="20.0" width="225.0" height="100.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="575.0" y="49.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">Ritual</text>
+<text x="575.0" y="70.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">3 ofrendas y</text>
+<text x="575.0" y="91.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">3 veladoras</text>
+<rect x="722.5" y="20.0" width="225.0" height="100.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="835.0" y="49.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">Cierre</text>
+<text x="835.0" y="70.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">rezo en el círculo</text>
+<text x="835.0" y="91.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">hasta que se disuelve</text>
+<rect x="982.5" y="20.0" width="225.0" height="100.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="1095.0" y="59.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">Huida</text>
+<text x="1095.0" y="80.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">en trajinera</text>
+<rect x="10.0" y="155.0" width="170.0" height="100.0" rx="4" fill="#F7E4E1" stroke="#8E1B12" stroke-width="1.6"/>
+<text x="95.0" y="194.5" font-weight="600" fill="#3B0A06" text-anchor="middle" dominant-baseline="central">El Charro Negro</text>
+<text x="95.0" y="215.5" font-weight="400" fill="#3B0A06" text-anchor="middle" dominant-baseline="central">Hacienda</text>
+<rect x="202.5" y="155.0" width="225.0" height="100.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="315.0" y="184.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">Persecución</text>
+<text x="315.0" y="205.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">a caballo; no entra</text>
+<text x="315.0" y="226.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">a la capilla</text>
+<rect x="462.5" y="155.0" width="225.0" height="100.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="575.0" y="184.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">Ofrenda</text>
+<text x="575.0" y="205.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">3 monedas en el</text>
+<text x="575.0" y="226.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">altar de la capilla</text>
+<rect x="722.5" y="155.0" width="225.0" height="100.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="835.0" y="184.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">Pelea</text>
+<text x="835.0" y="205.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">solo daño bendito;</text>
+<text x="835.0" y="226.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">×3 tras el agua bendita</text>
+<rect x="982.5" y="155.0" width="225.0" height="100.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="1095.0" y="184.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">Huida</text>
+<text x="1095.0" y="205.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">a pie hasta</text>
+<text x="1095.0" y="226.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">el portón</text>
+<rect x="10.0" y="290.0" width="170.0" height="100.0" rx="4" fill="#F7E4E1" stroke="#8E1B12" stroke-width="1.6"/>
+<text x="95.0" y="329.5" font-weight="600" fill="#3B0A06" text-anchor="middle" dominant-baseline="central">La Tzitzimime</text>
+<text x="95.0" y="350.5" font-weight="400" fill="#3B0A06" text-anchor="middle" dominant-baseline="central">Ex-convento</text>
+<rect x="202.5" y="290.0" width="225.0" height="100.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="315.0" y="319.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">Ritual</text>
+<text x="315.0" y="340.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">con oleadas</text>
+<text x="315.0" y="361.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">de cultistas</text>
+<rect x="462.5" y="290.0" width="225.0" height="100.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="575.0" y="319.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">En el techo</text>
+<text x="575.0" y="340.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">invisible; el copal</text>
+<text x="575.0" y="361.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">la revela 15 s</text>
+<rect x="722.5" y="290.0" width="225.0" height="100.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="835.0" y="319.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">Forma final</text>
+<text x="835.0" y="340.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">se le daña con</text>
+<text x="835.0" y="361.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">luz y rezo</text>
+<rect x="982.5" y="290.0" width="225.0" height="100.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="1095.0" y="329.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">Huida</text>
+<text x="1095.0" y="350.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">a la salida</text>
+</svg>
