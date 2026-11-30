@@ -186,15 +186,43 @@ def close_right_hand(arms, rig, knuckles=0.42, curl_degrees=105.0):
         v.co = pivot + rot @ (v.co - pivot)
 
 
+def split_sides(arms):
+    """Two objects, one per arm: with a one-handed weapon the game hides only the right arm (the one
+    holding it), so the left hand stays in view."""
+    import bmesh
+    left = arms.copy()
+    left.data = arms.data.copy()
+    bpy.context.collection.objects.link(left)
+    for obj, keep_left in ((arms, False), (left, True)):
+        bm = bmesh.new()
+        bm.from_mesh(obj.data)
+        drop = [v for v in bm.verts if (v.co.x < 0) == keep_left]   # the Padre's right is -X
+        bmesh.ops.delete(bm, geom=drop, context='VERTS')
+        bm.to_mesh(obj.data)
+        bm.free()
+    arms.name, arms.data.name = "BrazoDerecho", "BrazoDerecho"
+    left.name, left.data.name = "BrazoIzquierdo", "BrazoIzquierdo"
+    return [arms, left]
+
+
 def make_arms(old_mesh, rig):
+    global ARMS
     arms, mix, body, _ = trellis_arms(old_mesh, rig)
     close_right_hand(arms, rig)
-    return bind(arms, mix, body, rig)
+    arms, tris = bind(arms, mix, body, rig)
+    ARMS = split_sides(arms)
+    return arms, tris
+
+
+ARMS = []
 
 
 # Run the original arms script with the TRELLIS sleeves in place of the low-poly ones.
 source = open(os.path.join(HERE, "chr_brazos_padre.py"), encoding="utf-8").read()
 source = source.replace('mesh, triangles = b.finish("BrazosPadre", rig)',
                         'mesh, triangles = b.finish("BrazosPadre", rig)\nmesh, triangles = make_arms(mesh, rig)')
+source = source.replace('lp.export_fbx(rig, [mesh], "chr_brazos_padre.fbx")',
+                        'lp.export_fbx(rig, arms_pieces(), "chr_brazos_padre.fbx")')
 sys.argv = [os.path.join(HERE, "chr_brazos_padre.py")]
-exec(compile(source, sys.argv[0], "exec"), {"__name__": "__main__", "__file__": sys.argv[0], "make_arms": make_arms})
+exec(compile(source, sys.argv[0], "exec"), {"__name__": "__main__", "__file__": sys.argv[0], "make_arms": make_arms,
+                                            "arms_pieces": lambda: ARMS})

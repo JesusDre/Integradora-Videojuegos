@@ -76,11 +76,16 @@ namespace Animas.Items
             if (shownModel != null) Destroy(shownModel);
             var box = GetComponent<MeshRenderer>();
             if (box != null) box.enabled = false;
-            shownModel = Instantiate(item.model, transform);
-            // The pickup itself is scaled (it was a small cube); undo that so the model keeps its real size.
+            // The pickup itself is scaled (it was a small cube); a holder undoes that scale, so the model keeps
+            // its real size. The holder is not rotated: the model inside keeps its own rotation (models from
+            // Blender come turned 90°), and dividing the model's own scale per axis would squash it.
             Vector3 s = transform.lossyScale;
-            shownModel.transform.localScale = new Vector3(modelScale / s.x, modelScale / s.y, modelScale / s.z);
+            shownModel = new GameObject("Modelo");
+            shownModel.transform.SetParent(transform, false);
+            shownModel.transform.localScale = new Vector3(1f / s.x, 1f / s.y, 1f / s.z);
             shownModel.transform.localPosition = Vector3.down * 0.5f;  // the cube's bottom: the model sits on the floor
+            GameObject model = Instantiate(item.model, shownModel.transform, false);
+            model.transform.localScale = item.model.transform.localScale * (modelScale * item.modelSize);
         }
 
         public void Interact(Interactor interactor) => Collect(interactor.GetComponentInParent<Inventory>());
