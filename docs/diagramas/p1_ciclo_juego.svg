@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="320" viewBox="0 0 1100 320" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15">
+<defs><marker id="head" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#333333"/></marker></defs>
+<rect width="1100" height="320" fill="#FFFFFF"/>
+<path d="M 245.0 75.0 L 295.0 75.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 835.0 235.0 L 765.0 235.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 505.0 75.0 L 555.0 75.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 555.0 235.0 L 505.0 235.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 765.0 75.0 L 835.0 75.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 295.0 235.0 L 245.0 235.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 940.0 108.0 L 940.0 202.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 140.0 202.0 L 140.0 108.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<rect x="35.0" y="42.0" width="210.0" height="66.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="140.0" y="75.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">1. Avanzar</text>
+<rect x="295.0" y="42.0" width="210.0" height="66.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="400.0" y="64.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">2. Recoger</text>
+<text x="400.0" y="85.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">materiales</text>
+<rect x="555.0" y="42.0" width="210.0" height="66.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="660.0" y="64.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">3. Sobrevivir a</text>
+<text x="660.0" y="85.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">los cultistas</text>
+<rect x="835.0" y="42.0" width="210.0" height="66.0" rx="4" fill="#F7E4E1" stroke="#8E1B12" stroke-width="1.6"/>
+<text x="940.0" y="64.5" font-weight="600" fill="#3B0A06" text-anchor="middle" dominant-baseline="central">4. Llegar al</text>
+<text x="940.0" y="85.5" font-weight="400" fill="#3B0A06" text-anchor="middle" dominant-baseline="central">cuarto seguro</text>
+<rect x="835.0" y="202.0" width="210.0" height="66.0" rx="4" fill="#F7E4E1" stroke="#8E1B12" stroke-width="1.6"/>
+<text x="940.0" y="224.5" font-weight="600" fill="#3B0A06" text-anchor="middle" dominant-baseline="central">5. Craftear y curarse</text>
+<text x="940.0" y="245.5" font-weight="400" fill="#3B0A06" text-anchor="middle" dominant-baseline="central">en el altar</text>
+<rect x="555.0" y="202.0" width="210.0" height="66.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="660.0" y="224.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">6. Segunda</text>
+<text x="660.0" y="245.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">sección</text>
+<rect x="295.0" y="202.0" width="210.0" height="66.0" rx="4" fill="#F7E4E1" stroke="#8E1B12" stroke-width="1.6"/>
+<text x="400.0" y="224.5" font-weight="600" fill="#3B0A06" text-anchor="middle" dominant-baseline="central">7. Ritual en</text>
+<text x="400.0" y="245.5" font-weight="400" fill="#3B0A06" text-anchor="middle" dominant-baseline="central">el ancla</text>
+<rect x="35.0" y="202.0" width="210.0" height="66.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="140.0" y="224.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">8. Huida a</text>
+<text x="140.0" y="245.5" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">la salida</text>
+<rect x="103.0" y="135.0" width="74.1" height="40.0" fill="#FFFFFF" stroke="none"/>
+<text x="140.0" y="146.5" font-size="13" fill="#444444" font-style="italic" text-anchor="middle" dominant-baseline="central">siguiente</text>
+<text x="140.0" y="163.5" font-size="13" fill="#444444" font-style="italic" text-anchor="middle" dominant-baseline="central">instancia</text>
+</svg>

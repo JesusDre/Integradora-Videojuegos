@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="527" viewBox="0 0 1000 527" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15">
+<defs><marker id="head" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#333333"/></marker></defs>
+<rect width="1000" height="527" fill="#FFFFFF"/>
+<path d="M 315.0 85.0 L 425.0 85.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 575.0 85.0 L 705.0 85.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 315.0 133.0 L 425.0 133.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 575.0 133.0 L 705.0 133.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 315.0 181.0 L 425.0 181.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 575.0 181.0 L 705.0 181.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 315.0 229.0 L 425.0 229.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 575.0 229.0 L 705.0 229.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 315.0 277.0 L 425.0 277.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 575.0 277.0 L 705.0 277.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 315.0 325.0 L 425.0 325.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 575.0 325.0 L 705.0 325.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 315.0 373.0 L 425.0 373.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 575.0 373.0 L 705.0 373.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 315.0 421.0 L 425.0 421.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 575.0 421.0 L 705.0 421.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 315.0 469.0 L 425.0 469.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 575.0 469.0 L 705.0 469.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<text x="180" y="35" font-size="13" fill="#5A5A5A" text-anchor="middle" font-weight="600" dominant-baseline="central">MATERIALES (se recogen)</text>
+<text x="500" y="35" font-size="13" fill="#5A5A5A" text-anchor="middle" font-weight="600" dominant-baseline="central">F EN EL ALTAR</text>
+<text x="820" y="35" font-size="13" fill="#5A5A5A" text-anchor="middle" font-weight="600" dominant-baseline="central">OBJETO FABRICADO</text>
+<rect x="425.0" y="65.0" width="150.0" height="424.0" rx="4" fill="#2B1A18" stroke="#2B1A18" stroke-width="1.6"/>
+<text x="500.0" y="256.0" font-weight="600" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">Altar</text>
+<text x="500.0" y="277.0" font-weight="400" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">del cuarto</text>
+<text x="500.0" y="298.0" font-weight="400" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">seguro</text>
+<rect x="45.0" y="67.0" width="270.0" height="36.0" rx="4" fill="#F4F0E6" stroke="#7A6E55" stroke-width="1.6"/>
+<text x="180.0" y="85.0" font-weight="400" fill="#2A251A" text-anchor="middle" dominant-baseline="central">Botella + Sal</text>
+<rect x="705.0" y="67.0" width="230.0" height="36.0" rx="4" fill="#F7E4E1" stroke="#8E1B12" stroke-width="1.6"/>
+<text x="820.0" y="85.0" font-weight="600" fill="#3B0A06" text-anchor="middle" dominant-baseline="central">Agua bendita</text>
+<rect x="45.0" y="115.0" width="270.0" height="36.0" rx="4" fill="#F4F0E6" stroke="#7A6E55" stroke-width="1.6"/>
+<text x="180.0" y="133.0" font-weight="400" fill="#2A251A" text-anchor="middle" dominant-baseline="central">Casquillos + Sal</text>
+<rect x="705.0" y="115.0" width="230.0" height="36.0" rx="4" fill="#F7E4E1" stroke="#8E1B12" stroke-width="1.6"/>
+<text x="820.0" y="133.0" font-weight="600" fill="#3B0A06" text-anchor="middle" dominant-baseline="central">Balas de sal</text>
+<rect x="45.0" y="163.0" width="270.0" height="36.0" rx="4" fill="#F4F0E6" stroke="#7A6E55" stroke-width="1.6"/>
+<text x="180.0" y="181.0" font-weight="400" fill="#2A251A" text-anchor="middle" dominant-baseline="central">Sal</text>
+<rect x="705.0" y="163.0" width="230.0" height="36.0" rx="4" fill="#F7E4E1" stroke="#8E1B12" stroke-width="1.6"/>
+<text x="820.0" y="181.0" font-weight="600" fill="#3B0A06" text-anchor="middle" dominant-baseline="central">Línea de sal</text>
+<rect x="45.0" y="211.0" width="270.0" height="36.0" rx="4" fill="#F4F0E6" stroke="#7A6E55" stroke-width="1.6"/>
+<text x="180.0" y="229.0" font-weight="400" fill="#2A251A" text-anchor="middle" dominant-baseline="central">Cera + Mecha</text>
+<rect x="705.0" y="211.0" width="230.0" height="36.0" rx="4" fill="#F7E4E1" stroke="#8E1B12" stroke-width="1.6"/>
+<text x="820.0" y="229.0" font-weight="600" fill="#3B0A06" text-anchor="middle" dominant-baseline="central">Veladora</text>
+<rect x="45.0" y="259.0" width="270.0" height="36.0" rx="4" fill="#F4F0E6" stroke="#7A6E55" stroke-width="1.6"/>
+<text x="180.0" y="277.0" font-weight="400" fill="#2A251A" text-anchor="middle" dominant-baseline="central">Botella + Mezcal + Trapo</text>
+<rect x="705.0" y="259.0" width="230.0" height="36.0" rx="4" fill="#F7E4E1" stroke="#8E1B12" stroke-width="1.6"/>
+<text x="820.0" y="277.0" font-weight="600" fill="#3B0A06" text-anchor="middle" dominant-baseline="central">Molotov de mezcal</text>
+<rect x="45.0" y="307.0" width="270.0" height="36.0" rx="4" fill="#F4F0E6" stroke="#7A6E55" stroke-width="1.6"/>
+<text x="180.0" y="325.0" font-weight="400" fill="#2A251A" text-anchor="middle" dominant-baseline="central">Plata + Madera</text>
+<rect x="705.0" y="307.0" width="230.0" height="36.0" rx="4" fill="#F7E4E1" stroke="#8E1B12" stroke-width="1.6"/>
+<text x="820.0" y="325.0" font-weight="600" fill="#3B0A06" text-anchor="middle" dominant-baseline="central">Cruz de plata</text>
+<rect x="45.0" y="355.0" width="270.0" height="36.0" rx="4" fill="#F4F0E6" stroke="#7A6E55" stroke-width="1.6"/>
+<text x="180.0" y="373.0" font-weight="400" fill="#2A251A" text-anchor="middle" dominant-baseline="central">Chancla + Agua bendita</text>
+<rect x="705.0" y="355.0" width="230.0" height="36.0" rx="4" fill="#F7E4E1" stroke="#8E1B12" stroke-width="1.6"/>
+<text x="820.0" y="373.0" font-weight="600" fill="#3B0A06" text-anchor="middle" dominant-baseline="central">Chancla bendita</text>
+<rect x="45.0" y="403.0" width="270.0" height="36.0" rx="4" fill="#F4F0E6" stroke="#7A6E55" stroke-width="1.6"/>
+<text x="180.0" y="421.0" font-weight="400" fill="#2A251A" text-anchor="middle" dominant-baseline="central">Resina + Brasas</text>
+<rect x="705.0" y="403.0" width="230.0" height="36.0" rx="4" fill="#F7E4E1" stroke="#8E1B12" stroke-width="1.6"/>
+<text x="820.0" y="421.0" font-weight="600" fill="#3B0A06" text-anchor="middle" dominant-baseline="central">Copal</text>
+<rect x="45.0" y="451.0" width="270.0" height="36.0" rx="4" fill="#F4F0E6" stroke="#7A6E55" stroke-width="1.6"/>
+<text x="180.0" y="469.0" font-weight="400" fill="#2A251A" text-anchor="middle" dominant-baseline="central">Tela</text>
+<rect x="705.0" y="451.0" width="230.0" height="36.0" rx="4" fill="#F7E4E1" stroke="#8E1B12" stroke-width="1.6"/>
+<text x="820.0" y="469.0" font-weight="600" fill="#3B0A06" text-anchor="middle" dominant-baseline="central">Vendaje (cura 30)</text>
+</svg>

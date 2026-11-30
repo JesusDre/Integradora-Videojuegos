@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="470" viewBox="0 0 1180 470" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15">
+<defs><marker id="head" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#333333"/></marker></defs>
+<rect width="1180" height="470" fill="#FFFFFF"/>
+<rect x="20" y="20" width="1140" height="110" rx="6" fill="#FAFAF8" stroke="#9A9A9A" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="32" y="38" font-weight="600" fill="#5A5A5A" font-size="13" letter-spacing="0.6">INTERFAZ (UI)</text>
+<rect x="20" y="170" width="1140" height="110" rx="6" fill="#FAFAF8" stroke="#9A9A9A" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="32" y="188" font-weight="600" fill="#5A5A5A" font-size="13" letter-spacing="0.6">JUEGO</text>
+<rect x="20" y="320" width="1140" height="110" rx="6" fill="#FAFAF8" stroke="#9A9A9A" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="32" y="338" font-weight="600" fill="#5A5A5A" font-size="13" letter-spacing="0.6">BASE</text>
+<path d="M 590.0 130.0 L 590.0 170.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<path d="M 590.0 280.0 L 590.0 320.0" fill="none" stroke="#333333" stroke-width="1.6" marker-end="url(#head)"/>
+<rect x="50.0" y="64.0" width="171.7" height="44.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="135.8" y="86.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">HUDController</text>
+<rect x="235.7" y="64.0" width="171.7" height="44.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="321.5" y="86.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">InventoryUI</text>
+<rect x="421.3" y="64.0" width="171.7" height="44.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="507.2" y="86.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">AltarUI</text>
+<rect x="607.0" y="64.0" width="171.7" height="44.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="692.8" y="86.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">PauseMenu</text>
+<rect x="792.7" y="64.0" width="171.7" height="44.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="878.5" y="86.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">DeathScreen</text>
+<rect x="978.3" y="64.0" width="171.7" height="44.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="1064.2" y="86.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">VictoryScreen</text>
+<rect x="50.0" y="214.0" width="145.1" height="44.0" rx="4" fill="#F7E4E1" stroke="#8E1B12" stroke-width="1.6"/>
+<text x="122.6" y="236.0" font-weight="600" fill="#3B0A06" text-anchor="middle" dominant-baseline="central">Player</text>
+<rect x="209.1" y="214.0" width="145.1" height="44.0" rx="4" fill="#F7E4E1" stroke="#8E1B12" stroke-width="1.6"/>
+<text x="281.7" y="236.0" font-weight="600" fill="#3B0A06" text-anchor="middle" dominant-baseline="central">Enemies</text>
+<rect x="368.3" y="214.0" width="145.1" height="44.0" rx="4" fill="#F7E4E1" stroke="#8E1B12" stroke-width="1.6"/>
+<text x="440.9" y="236.0" font-weight="600" fill="#3B0A06" text-anchor="middle" dominant-baseline="central">Entities</text>
+<rect x="527.4" y="214.0" width="145.1" height="44.0" rx="4" fill="#F7E4E1" stroke="#8E1B12" stroke-width="1.6"/>
+<text x="600.0" y="236.0" font-weight="600" fill="#3B0A06" text-anchor="middle" dominant-baseline="central">Items</text>
+<rect x="686.6" y="214.0" width="145.1" height="44.0" rx="4" fill="#F7E4E1" stroke="#8E1B12" stroke-width="1.6"/>
+<text x="759.1" y="236.0" font-weight="600" fill="#3B0A06" text-anchor="middle" dominant-baseline="central">Levels</text>
+<rect x="845.7" y="214.0" width="145.1" height="44.0" rx="4" fill="#F7E4E1" stroke="#8E1B12" stroke-width="1.6"/>
+<text x="918.3" y="236.0" font-weight="600" fill="#3B0A06" text-anchor="middle" dominant-baseline="central">Narrative</text>
+<rect x="1004.9" y="214.0" width="145.1" height="44.0" rx="4" fill="#F7E4E1" stroke="#8E1B12" stroke-width="1.6"/>
+<text x="1077.4" y="236.0" font-weight="600" fill="#3B0A06" text-anchor="middle" dominant-baseline="central">Audio</text>
+<rect x="50.0" y="364.0" width="208.8" height="44.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="154.4" y="386.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">Health</text>
+<rect x="272.8" y="364.0" width="208.8" height="44.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="377.2" y="386.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">SceneFlow</text>
+<rect x="495.6" y="364.0" width="208.8" height="44.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="600.0" y="386.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">GameSettings</text>
+<rect x="718.4" y="364.0" width="208.8" height="44.0" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.6"/>
+<text x="822.8" y="386.0" font-weight="400" fill="#1E1E1E" text-anchor="middle" dominant-baseline="central">SaveSystem</text>
+<rect x="941.2" y="364.0" width="208.8" height="44.0" rx="4" fill="#F4F0E6" stroke="#7A6E55" stroke-width="1.6"/>
+<text x="1045.6" y="386.0" font-weight="400" fill="#2A251A" text-anchor="middle" dominant-baseline="central">ScriptableObjects</text>
+<rect x="518.5" y="138.5" width="143.1" height="23.0" fill="#FFFFFF" stroke="none"/>
+<text x="590.0" y="150.0" font-size="13" fill="#444444" font-style="italic" text-anchor="middle" dominant-baseline="central">escucha sus eventos</text>
+<rect x="573.6" y="288.5" width="32.7" height="23.0" fill="#FFFFFF" stroke="none"/>
+<text x="590.0" y="300.0" font-size="13" fill="#444444" font-style="italic" text-anchor="middle" dominant-baseline="central">usa</text>
+</svg>

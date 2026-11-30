@@ -1,34 +1,93 @@
-# Defensa del proyecto: Ánimas mexicanas
+# Defensa del proyecto — Parte 2: sistemas y código
 
-Este documento es para **todo el equipo**. Explica qué hace el juego, cómo está construido y por qué se tomó cada decisión, en palabras que se entienden sin saber programar. La rúbrica da 5 puntos a que **cada integrante** demuestre conocer el código y las decisiones técnicas; si lees esto completo, puedes contestar las preguntas del profesor.
+**Ánimas mexicanas** · cómo funciona el juego por dentro
 
-Cómo usarlo:
-- Lee primero las secciones 1 a 4 (10 minutos). Después, el sistema que te toque explicar.
+Esta es la segunda parte de la defensa. La **[Parte 1](DEFENSA_PARTE1_GENERAL.md)** explica el juego, los enemigos, los objetos, las herramientas y el flujo de trabajo; léela primero. Esta parte explica **cómo está construido cada sistema**, con los scripts reales, por qué se hizo así y qué preguntas puede hacer el profesor. Está escrita para alguien que no programa. La rúbrica da 5 puntos a que **cada integrante** demuestre conocer el código y las decisiones técnicas.
+
+Cómo usarla:
+- Lee las secciones 1 a 4, unos 15 minutos. Después, el sistema que te toque explicar en la sección 5.
 - Para practicar, usa el prompt #9 de `docs/PROMPTS.md`: Claude te hace preguntas como el profesor.
-- Este documento crece con el juego: **cada sistema nuevo agrega su sección en el mismo pull request** (regla de `CLAUDE.md`). Las secciones marcadas "Pendiente" todavía no existen en el juego.
+- Este documento crece con el juego: **cada sistema nuevo agrega su sección en el mismo pull request** (regla de `CLAUDE.md`).
 
 ---
 
-## 1. El juego en dos minutos
-- **Qué es:** terror en primera persona para un jugador, en Unity, para PC con Windows.
-- **Historia:** el Padre Anselmo Quiroz, un exorcista retirado, va a tres lugares malditos de México donde una secta ficticia, los Hijos de la Estrella Negra, está despertando a una entidad del folclore. Para salir de cada lugar tiene que romper el ancla de la entidad.
-- **Los tres niveles ("instancias"):** Xochimilco con La Llorona, una hacienda del Bajío con el Charro Negro y un ex-convento con la Tzitzimime. Cada uno dura unos 10 minutos.
-- **El ciclo de juego:** avanzar → recoger materiales → sobrevivir a los cultistas → llegar al cuarto seguro → craftear en el altar y curarse → segunda sección → ritual en el ancla → huida.
-- **Cómo se gana y se pierde:** se gana cruzando la salida de la instancia 3. Se pierde si la vida llega a 0; entonces aparece la pantalla de derrota y con Reintentar se vuelve al último cuarto seguro.
-- **Qué lo hace distinto:** las entidades no se vencen con balas, sino con objetos de fe fabricados en el altar (agua bendita, línea de sal, cruz de plata, copal) y con el rezo.
+## 1. Mapa del código
 
-El diseño completo está en `docs/GDD.md` (versión 2.2).
+### 1.1 Las tres capas
+Los 145 scripts del juego están en `Assets/_Project/Scripts`, en una carpeta por área. Se organizan en tres capas:
 
-## 2. Cómo se hizo
-- **Quién:** todo el trabajo (código, arte, audio, UI, niveles y textos) lo hizo Jesús, apoyado en Claude (IA). El equipo revisó el diseño y prepara la defensa con este documento.
-- **Herramientas:**
-  - **Unity 6.3 LTS** (`6000.3.27f1`): el motor del juego. LTS significa versión con soporte largo; se eligió por estabilidad con la entrega en diciembre.
-  - **URP** (Universal Render Pipeline): el sistema de gráficos de Unity pensado para PC y consolas comunes; da luces, niebla y post-procesado sin pedir una computadora muy potente.
-  - **Claude Code**: escribe y explica el código C# dentro del repositorio. Lee `CLAUDE.md`, que contiene las reglas del proyecto.
-  - **Unity CLI y el paquete Pipeline**: permiten que Claude controle el Editor de Unity (crear objetos, abrir escenas) en vez de editar archivos a mano.
-  - **Blender MCP, Meshy/Tripo y Mixamo**: para modelos 3D y animaciones.
-  - **GitHub**: guarda el proyecto, las tareas (issues, una por tarea con su sprint) y los cambios (pull requests).
-- **Cómo se trabajó cada tarea:** un issue → una rama → plan antes de programar → cambios pequeños probados en Play Mode → revisión contra la rúbrica (`/revisar-rubrica`) → pull request → fusión a `main`. La rama `main` está protegida: nada entra sin pull request.
+![Arquitectura en capas](diagramas/p2_arquitectura.svg)
+
+**Cómo leerlo.** Cada recuadro es una capa y cada caja es una carpeta de scripts (o un script, en la capa de interfaz).
+- **Interfaz (UI):** lo que se ve en pantalla, como el HUD, el inventario, el altar y los menús. No decide nada del juego; solo **escucha los eventos** de la capa de abajo y se actualiza.
+- **Juego:** las reglas.
+  - `Player`: el Padre.
+  - `Enemies`: cultistas, muñecas, chaneques y arañas.
+  - `Entities`: los tres jefes.
+  - `Items`: inventario y crafteo.
+  - `Levels`: puertas, cuartos seguros, ritual y oleadas.
+  - `Narrative`: voces y subtítulos.
+  - `Audio`.
+- **Base:** piezas que usan todos. `Health` es la vida de cualquier personaje, `SceneFlow` cambia de escena, `GameSettings` guarda las opciones y `SaveSystem` guarda la partida. Los **ScriptableObjects** son archivos de datos (vida, daño, recetas) que se ajustan sin tocar el código.
+
+**Por qué así.** Las flechas van solo hacia abajo: la vida no sabe que existe una barra en el HUD. Así se puede cambiar la interfaz sin romper las reglas, y cada parte se explica por separado.
+
+### 1.2 El Padre: un objeto, muchos componentes
+![Componentes del jugador](diagramas/p2_jugador.svg)
+
+**Cómo leerlo.** En Unity, el Padre es **un solo GameObject** con muchos **componentes**. Cada componente es un script con un solo trabajo:
+- **Movimiento:** caminar y correr (`PlayerController`), mirar (`PlayerLook`) y la resistencia (`PlayerStamina`).
+- **Combate:** cuerpo a cuerpo (`PlayerCombat`), armas de fuego (`PlayerShotgun`) y cambiar de arma (`WeaponSwitcher`).
+- **Objetos:** el inventario (`Inventory`), usar objetos (`ItemUser`) y la tecla F (`Interactor`).
+- **Vida:** la vida (`Health`), qué pasa al morir (`PlayerDeathHandler`) y reaparecer (`PlayerRespawn`).
+- **Fe:** el rezo (`PlayerPrayer`) con su círculo (`PrayerCircle`) y la linterna (`Flashlight`).
+- **Vista:** los brazos en primera persona (`FirstPersonArms`), el balanceo del arma (`ViewModelMotion`) y los sonidos del Padre (`PlayerAudio`).
+
+**Por qué así.** Un script gigante con todo sería imposible de explicar y de probar. Con piezas pequeñas, cada una se entiende en minutos; además, `Health` es el mismo componente para el Padre, los cultistas y los jefes.
+
+## 2. Flujos importantes
+
+### 2.1 Eventos: cómo se avisan los sistemas
+![Eventos de la vida](diagramas/p2_eventos_vida.svg)
+
+**Cómo leerlo.** `Health` tiene tres **eventos**, que son avisos a los que otros scripts se suscriben:
+- **`Changed`** avisa que la vida cambió: el HUD mueve la barra.
+- **`Damaged`** avisa que el Padre recibió daño:
+  - los bordes de la pantalla se ponen rojos;
+  - suena un quejido;
+  - si el Padre está en el ritual y el golpe es de 15 o más, la barra baja 10 %.
+- **`Died`** avisa que la vida llegó a 0:
+  - se bloquean los controles;
+  - aparece la pantalla de derrota;
+  - la pantalla de victoria suma una muerte a sus estadísticas.
+
+**Por qué así.** `Health` no conoce a ninguno de ellos: solo grita "me dañaron" y quien quiera escucha. Para agregar algo nuevo, como un sonido de latido, basta suscribirse, sin tocar `Health`. El mismo patrón usan el inventario (`Inventory.Changed`), el ritual (`RitualController.Completed`) y las armas (`WeaponBag.Changed`).
+
+### 2.2 Guardar y reaparecer
+![Guardado y reaparición](diagramas/p2_guardado.svg)
+
+**Cómo leerlo.** La fila de arriba es el **guardado** y la de abajo, la **reaparición**.
+- **Guardado:**
+  1. Al entrar al cuarto seguro, `SafeRoom` cierra la puerta.
+  2. Le pide a `PlayerPersistence.Capture()` una "foto" del Padre: vida, inventario, materiales, armas, recetas, notas y ofrendas.
+  3. `SaveSystem.Save()` escribe esa foto en el archivo `partida.json`, en la carpeta de datos del usuario (`Application.persistentDataPath`).
+- **Reaparición:**
+  1. Cuando la vida llega a 0 y el jugador presiona *Reintentar*, `PlayerRespawn.Respawn()` lee ese archivo con `SaveSystem.Load()`.
+  2. Mueve al Padre al cuarto seguro.
+  3. `PlayerPersistence.Restore()` le devuelve lo que tenía, con al menos 60 de vida.
+
+**Por qué así.** JSON es texto legible: se puede abrir el archivo y ver qué se guardó. Se escribe primero en un archivo temporal y luego se reemplaza el original, para que un corte de luz a medio guardar no deje la partida rota.
+
+### 2.3 El ritual
+![Ritual](diagramas/p2_ritual.svg)
+
+**Cómo leerlo.**
+1. Con las 3 ofrendas en el inventario, el Padre las coloca en el **ancla** (`Anchor`) con F.
+2. Al completarlas, el ancla lanza el evento `OfferingsComplete`.
+3. `RitualController` lo escucha y dibuja el **círculo dorado**. Al mismo tiempo, `WaveSpawner` empieza a mandar **oleadas** de cultistas.
+4. Mientras el Padre está dentro del círculo, la **barra** se llena en 60 s. Salir la pausa, y un golpe de 15 o más la baja 10 % (la nota de la derecha).
+5. Al llenarse, `RitualController` lanza `Completed`: la entidad se debilita y empieza la **huida** (`EscapeRun`).
+6. Al llegar a la salida (`LevelExit`), se carga la siguiente instancia.
 
 ## 3. Conceptos de Unity que hay que conocer
 | Término | Qué es, en simple |
