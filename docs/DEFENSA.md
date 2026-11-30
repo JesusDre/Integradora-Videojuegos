@@ -1808,6 +1808,20 @@ La genera `Tools/Audio/sintetizar_escopeta.py`, que crea las cinco candidatas si
 | ¿Por qué los pasos van por distancia y no por tiempo? | Así coinciden con la velocidad (corriendo suenan más seguido) y no suenan al estar quieto o rezando. |
 | ¿Por qué un silbato de la muerte para el cultista? | Es un instrumento mexica real usado en rituales, encaja con la secta y da miedo. Además se puede sintetizar con ruido filtrado, cosa que un grito humano no. |
 
+#### Cambiar los sonidos por versiones de ElevenLabs (#210)
+
+**Qué es.** `docs/AUDIOS_ELEVENLABS.md` lista los 118 sonidos del juego: qué son, cuándo suenan, cuánto duran y qué escribirle a ElevenLabs (una página que genera efectos, música y voces con inteligencia artificial) para obtener una versión más realista. Para las 24 frases del Padre da el texto exacto, porque el subtítulo dice eso mismo.
+
+**Cómo funciona.** Unity no guarda "el sonido del machete" sino una referencia al archivo `machete_golpe.wav`. Si ese archivo se reemplaza por otro con el mismo nombre, todo lo que lo usaba suena con el nuevo, sin tocar escenas ni prefabs. `Tools/Audio/importar_elevenlabs.py` hace ese reemplazo: toma una carpeta con las descargas renombradas, las convierte con `ffmpeg` al formato del juego (WAV mono de 44.1 kHz, mono porque los sonidos 3D lo necesitan), recorta el silencio de los sonidos cortos (los loops de ambiente y música se dejan enteros para que empaten al repetirse) y al final corre `nivelar.py` para que el nuevo suene tan fuerte como los demás de su tipo.
+
+**Por qué así.** Los sonidos actuales los sintetizamos nosotros con código; sirven, pero las voces suenan robóticas. Cambiarlos archivo por archivo permite mejorar primero lo que más se nota y regresar a cualquier original con Git.
+
+**Preguntas probables.**
+| Pregunta | Respuesta |
+|---|---|
+| ¿Se pueden usar en el juego? | Con el plan gratis sí, porque el proyecto no se vende, pero hay que dar crédito a ElevenLabs en los créditos y en `LICENCIAS.md`. |
+| ¿Por qué no se cambian a mano en Unity? | Porque habría que reasignar cada sonido en cada prefab y escena. Sobrescribir el archivo actualiza todas las referencias a la vez. |
+
 ### 5.16 Arte: modelos, animaciones e iluminación
 *Cultista: issues #3 y #4. La Llorona: issues #17 y #18. El Charro Negro y su caballo: issues #17 y #37. La Tzitzimime: issues #17 y #41. Objetos clave: #29. Props: #19. Brazos del Padre: #28. Pendiente: iluminación, texturas (#101), cielo (#102) y ambiente (#103).*
 
