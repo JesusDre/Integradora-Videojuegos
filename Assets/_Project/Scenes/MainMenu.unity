@@ -1325,7 +1325,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4283739611
-  m_fontColor: {r: 0.86, g: 0.68, b: 0.33, a: 1}
+  m_fontColor: {r: 0.72, g: 0.07, b: 0.05, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -1352,7 +1352,7 @@ MonoBehaviour:
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
-  m_characterSpacing: 0
+  m_characterSpacing: 4
   m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0
@@ -1536,7 +1536,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontColor: {r: 0.86, g: 0.68, b: 0.33, a: 1}
+  m_fontColor: {r: 0.72, g: 0.07, b: 0.05, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -1563,7 +1563,7 @@ MonoBehaviour:
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
-  m_characterSpacing: 0
+  m_characterSpacing: 4
   m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0
@@ -1700,7 +1700,7 @@ MonoBehaviour:
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
-  m_characterSpacing: 6
+  m_characterSpacing: 4
   m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0
@@ -4959,7 +4959,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4283739611
-  m_fontColor: {r: 0.86, g: 0.68, b: 0.33, a: 1}
+  m_fontColor: {r: 0.72, g: 0.07, b: 0.05, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -4986,7 +4986,7 @@ MonoBehaviour:
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
-  m_characterSpacing: 0
+  m_characterSpacing: 4
   m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0
@@ -9837,6 +9837,18 @@ PrefabInstance:
     - target: {fileID: 3114755608637154818, guid: cf10ef3429d5f459d8374e97cec6ac24, type: 3}
       propertyPath: m_TextStyleHashCode
       value: -1183493901
+      objectReference: {fileID: 0}
+    - target: {fileID: 3407649087354021672, guid: cf10ef3429d5f459d8374e97cec6ac24, type: 3}
+      propertyPath: m_fontColor.b
+      value: 0.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 3407649087354021672, guid: cf10ef3429d5f459d8374e97cec6ac24, type: 3}
+      propertyPath: m_fontColor.g
+      value: 0.07
+      objectReference: {fileID: 0}
+    - target: {fileID: 3407649087354021672, guid: cf10ef3429d5f459d8374e97cec6ac24, type: 3}
+      propertyPath: m_fontColor.r
+      value: 0.72
       objectReference: {fileID: 0}
     - target: {fileID: 3407649087354021672, guid: cf10ef3429d5f459d8374e97cec6ac24, type: 3}
       propertyPath: m_TextStyleHashCode

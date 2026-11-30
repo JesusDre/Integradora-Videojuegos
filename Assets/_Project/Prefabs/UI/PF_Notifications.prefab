@@ -235,6 +235,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Animas.UI.NotificationUI
   inventory: {fileID: 0}
+  prayer: {fileID: 0}
   label: {fileID: 3275826266167432458}
   visibleSeconds: 2
   fadeSeconds: 0.5

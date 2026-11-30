@@ -236,9 +236,9 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 0.13, g: 0.12, b: 0.12, a: 0.95}
-    m_HighlightedColor: {r: 0.42, g: 0.2, b: 0.12, a: 1}
-    m_PressedColor: {r: 0.6, g: 0.3, b: 0.15, a: 1}
-    m_SelectedColor: {r: 0.42, g: 0.2, b: 0.12, a: 1}
+    m_HighlightedColor: {r: 0.75, g: 0.35, b: 0.32, a: 1}
+    m_PressedColor: {r: 0.45, g: 0.12, b: 0.1, a: 1}
+    m_SelectedColor: {r: 0.75, g: 0.35, b: 0.32, a: 1}
     m_DisabledColor: {r: 0.1, g: 0.1, b: 0.1, a: 0.6}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
@@ -357,9 +357,9 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 0.13, g: 0.12, b: 0.12, a: 0.95}
-    m_HighlightedColor: {r: 0.42, g: 0.2, b: 0.12, a: 1}
-    m_PressedColor: {r: 0.6, g: 0.3, b: 0.15, a: 1}
-    m_SelectedColor: {r: 0.42, g: 0.2, b: 0.12, a: 1}
+    m_HighlightedColor: {r: 0.75, g: 0.35, b: 0.32, a: 1}
+    m_PressedColor: {r: 0.45, g: 0.12, b: 0.1, a: 1}
+    m_SelectedColor: {r: 0.75, g: 0.35, b: 0.32, a: 1}
     m_DisabledColor: {r: 0.1, g: 0.1, b: 0.1, a: 0.6}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
@@ -645,7 +645,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontColor: {r: 0.86, g: 0.68, b: 0.33, a: 1}
+  m_fontColor: {r: 0.72, g: 0.07, b: 0.05, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -672,7 +672,7 @@ MonoBehaviour:
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
-  m_characterSpacing: 0
+  m_characterSpacing: 4
   m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0
