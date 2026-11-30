@@ -22,5 +22,8 @@ MonoBehaviour:
   useClip: {fileID: 0}
   meleeWeapon: {fileID: 11400000, guid: 8d333edbcf9aeee01ae91dd25d077a56, type: 2}
   rangedWeapon: {fileID: 0}
+  ammoLimit: 99
+  ammoSharesLimitWith: {fileID: 0}
   worldPrefab: {fileID: 0}
-  model: {fileID: 919132149155446097, guid: c4f3103a1bc6aedecb75ff6fd7116eb5, type: 3}
+  model: {fileID: 919132149155446097, guid: a6cd06bddd23cabf589ab1dd9e17a905, type: 3}
+  modelSize: 0.35

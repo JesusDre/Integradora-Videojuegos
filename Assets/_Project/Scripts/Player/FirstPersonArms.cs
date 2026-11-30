@@ -31,6 +31,8 @@ namespace Animas.Player
         MeleeWeaponDefinition shownWeapon;
         GameObject heldModel;
         bool prayingNormally;
+        SkinnedMeshRenderer rightArmSkin;
+        float handsUntil;
 
         void OnEnable()
         {
@@ -56,6 +58,8 @@ namespace Animas.Player
         {
             OnSwitched();
             ritual = FindAnyObjectByType<Animas.Levels.RitualController>();
+            foreach (SkinnedMeshRenderer skin in visuals.GetComponentsInChildren<SkinnedMeshRenderer>(true))
+                if (skin.name == "BrazoDerecho") rightArmSkin = skin;
         }
 
         void Update()
@@ -67,13 +71,23 @@ namespace Animas.Player
             // Hands together while praying: the normal prayer (it reports its progress) or the ritual,
             // which fills while the Padre stands inside its circle (#131).
             bool ritualPraying = ritual != null && ritual.Filling;
-            animator.SetBool(PrayingBool, prayingNormally || ritualPraying);
+            bool praying = prayingNormally || ritualPraying;
+            animator.SetBool(PrayingBool, praying);
+
+            // With a one-handed melee weapon the right arm (the one holding it) is hidden and only the weapon
+            // shows: the hand clipped through the handles. The left hand stays. The bones keep animating, so
+            // the weapon still swings with the hand; only the skin is hidden. The right hand comes back for
+            // what needs it: praying, throwing, reaching for something. (Guns hide both arms: see OnSwitched.)
+            if (rightArmSkin != null)
+                rightArmSkin.enabled = heldModel == null || praying || Time.time < handsUntil;
         }
 
         void OnSwung() => animator.SetTrigger(AttackTrigger);
-        void OnThrew() => animator.SetTrigger(ThrowTrigger);
-        void OnReach() => animator.SetTrigger(PickUpTrigger);
-        void OnInteracted(IInteractable used) => animator.SetTrigger(PickUpTrigger);
+        void OnThrew() { animator.SetTrigger(ThrowTrigger); ShowHandsFor(1f); }
+        void OnReach() { animator.SetTrigger(PickUpTrigger); ShowHandsFor(0.8f); }
+        void OnInteracted(IInteractable used) { animator.SetTrigger(PickUpTrigger); ShowHandsFor(0.8f); }
+
+        void ShowHandsFor(float seconds) => handsUntil = Time.time + seconds;
 
         // PlayerPrayer sends -1 when the prayer stops (released, cancelled or complete).
         void OnPrayerProgress(float progress) => prayingNormally = progress >= 0f;

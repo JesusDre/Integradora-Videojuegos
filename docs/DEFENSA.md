@@ -2088,6 +2088,19 @@ En Unity, cada FBX tomó su textura (`Art/Textures/Meshy/T_*.png`, 512 px, filtr
 | ¿Por qué no se cambió cada prefab a mano? | Porque cada objeto se usa en 3–6 lugares; cambiar el contenido del FBX conservando nombres actualiza todos a la vez y no se olvida ninguno. |
 | ¿Qué es "Smart Topology"? | Un modo de Meshy que genera mallas limpias y ligeras pensadas para juegos, en vez de mallas muy densas para imprimir. |
 
+#### Arreglos del playtest: mano, objetos en el suelo, arañas, valla y antorchas (#204)
+
+![Machete con la mano izquierda visible, antorcha de pie y araña grande](img/ui/arreglos_visuales.png)
+
+- **Armas de una mano (machete, chancla, cruz, martillo):** la mano derecha atravesaba los mangos. Ahora el brazo derecho se oculta y solo se ve el arma; **la mano izquierda se queda**. Para eso `Tools/Blender/brazos_padre_trellis.py` exporta los brazos como dos mallas, `BrazoDerecho` y `BrazoIzquierdo` (mismo esqueleto y animaciones), y `FirstPersonArms` apaga solo el *renderer* del derecho mientras hay un arma cuerpo a cuerpo. Los huesos siguen animándose, así que el arma se mueve igual al golpear. La mano derecha vuelve al rezar, lanzar o recoger algo. Las armas de fuego (de dos manos) siguen sin brazos.
+- **Objetos aplastados en el suelo (las vendas):** `PickupItem` dividía la escala del modelo eje por eje para deshacer la escala del cubito recogible; como los modelos de Blender vienen girados 90°, los ejes no coincidían y quedaban aplastados. Ahora un objeto intermedio sin girar deshace la escala del cubo y el modelo va adentro con su giro y escala propios.
+- **Machete enorme en el suelo:** los items tienen un campo nuevo, `modelSize` (tamaño en el suelo). El machete, la escopeta y la ballesta usan ahora su modelo de TRELLIS al 35 %, 60 % y 100 %.
+- **Arañas:** 2.5 veces más grandes (el hijo `Modelo` y su collider en `PF_Arana`; la raíz no se escala porque cada copia en la escena guarda su propia escala).
+- **Hacienda:** dos tramos de cerca de `Decoracion_Hacienda` estaban a 3 m de altura junto al inicio; se bajaron al suelo como el resto de la fila.
+- **Convento:** las 12 antorchas eran solo luz y fuego, flotando en medio de los cuartos (a 3.7–4.7 m de la pared). Ahora cada una tiene la antorcha (`Tools/Blender/env_antorcha.py`: mango de madera, copa de hierro y trapo) sobre un poste de hierro con base que llega al suelo, como un candelabro de iglesia.
+
+**Prueba (Play Mode y vistas en el Editor).** Machete equipado: solo el arma y la mano izquierda. Venda, botella, veladora, copal, escopeta y machete tirados al suelo a tamaño normal. Antorcha de pie y araña grande vistas en el convento. Sin errores.
+
 #### Texturas tipo PS1 para objetos y escenarios (#194)
 
 **Qué cambió.** Los objetos y escenarios hechos en Blender por script (trajinera, choza, carreta, pozo, barriles, cruz, veladora, armas que no se cambiaron, etc.: 47 modelos) solo tenían colores planos. Ahora tienen textura estilo PlayStation 1: veta en la madera, grietas en la piedra, rayones en el metal, tejido en la tela, hojas y paja en lo vegetal, pintura descarapelada en lo pintado y mugre suave en lo demás.

@@ -44,6 +44,8 @@ namespace Animas.Items
         public GameObject worldPrefab;
         [Tooltip("The 3D model shown when it lies on the floor (issue #19). Empty = the generic box.")]
         public GameObject model;
+        [Tooltip("Size of that model on the floor (1 = as modeled). Some weapon models are larger than life.")]
+        [Min(0.05f)] public float modelSize = 1f;
 
         public bool IsMaterial => category == ItemCategory.Material;
         public bool IsAmmo => category == ItemCategory.Ammo;
