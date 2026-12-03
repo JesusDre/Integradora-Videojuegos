@@ -52,3 +52,19 @@ La build de Windows (`AnimasMexicanas.exe`, Direct3D 11) se probó en la misma P
 **Pendiente:**
 - **Windows real:** repetir en una PC con Windows; la prueba de Proton no la sustituye del todo.
 - **Otra PC:** repetir en otra computadora, si el equipo tiene una más modesta.
+
+## 3 de diciembre de 2026 · build final de Windows (#58)
+
+Build sin las escenas de prueba (solo menú y las tres instancias), probada en la misma PC con Proton 11 y `-benchmark`:
+
+| Instancia | Cultistas activos | FPS promedio | 1 % más lento |
+|---|---|---|---|
+| Xochimilco | 9 | 247 | 85 |
+| Hacienda | 11 | 205 | 64 |
+| Ex-convento | 13 | 224 | 92 |
+
+- **Resultado:** las tres instancias cargan y el registro del juego no tiene excepciones.
+- **Tirón:** uno solo de 56 ms en la hacienda, a los 3 s de cargar (cuando aparecen los cultistas). No se siente al jugar.
+- **Contra la build de octubre:** el promedio bajó de 258–301 a 205–247 FPS porque desde entonces se agregaron vegetación, enemigos menores y efectos. Sigue muy por encima de 60.
+
+**Pendiente:** probarla en una PC con Windows real y en otra computadora (criterio del issue #58).

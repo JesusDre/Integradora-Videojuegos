@@ -2,6 +2,15 @@
 
 Juego de terror en primera persona para un jugador, hecho en Unity para la integradora de Videojuegos. El Padre Anselmo Quiroz, un exorcista retirado, tiene que escapar de tres lugares malditos de México: Xochimilco (La Llorona), una hacienda del Bajío (el Charro Negro) y un ex-convento (la Tzitzimime). Entrega a mediados de diciembre de 2026.
 
+## Cómo jugar (ejecutable para Windows)
+1. Descomprime `AnimasMexicanas_<fecha>.zip` en cualquier carpeta.
+2. Abre `AnimasMexicanas.exe`. No necesita instalación.
+3. Requisitos: Windows 10 u 11 de 64 bits y una tarjeta de video con DirectX 11.
+
+Controles: WASD mover · mouse cámara · Shift correr · Ctrl agacharse · clic izquierdo atacar o disparar · clic derecho apuntar · C recargar · Q o rueda cambiar de arma · F interactuar · R rezar (mantener) · E linterna · 1–4 objetos rápidos · Tab inventario · Esc pausa.
+
+La campaña dura unos 30 minutos: Xochimilco, la hacienda y el ex-convento, en ese orden. Cómo generar el ejecutable desde Unity: `docs/BUILD.md`.
+
 ## Versión de Unity
 Todos usan la misma: **Unity 6.3 LTS `6000.3.27f1`** con el módulo **Windows Build Support (Mono)** (es la que dice `ProjectSettings/ProjectVersion.txt`). Plantilla de inicio: Universal 3D (URP).
 
