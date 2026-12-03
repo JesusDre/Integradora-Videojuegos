@@ -2322,14 +2322,15 @@ Muy por encima de los 60 FPS que pide la rúbrica. El detalle está en `docs/BIT
 
 **La build de la demo (#64).** En el menú *Ánimas → Build → Windows (demo)*, `BuildTools` (en `Assets/_Project/Editor`) compila todas las escenas de *Build Settings* en `Builds/Windows/AnimasMexicanas_<fecha>/`. Después borra la carpeta de depuración que Unity agrega (`_DoNotShip`) y lo comprime en un `.zip` para llevarlo a otra computadora. La primera build de Windows se probó con Proton: corrió a 258–301 FPS de promedio y sin errores. Los pasos están en `docs/BUILD.md`.
 
-**La build final (#58).** Para la entrega, en *Build Settings* quedaron activas solo cinco escenas: `MainMenu` y las tres instancias. Las de prueba (`Sandbox`, `EnemyArena`, `CharroArena` y `TzitzimimeArena`) siguen en el proyecto, pero desactivadas, así que no viajan en el ejecutable ni se pueden abrir desde él. La build pesa 54 MB comprimida y, probada con Proton, corrió a 205–247 FPS de promedio y sin excepciones (ver `docs/BITACORA_RENDIMIENTO.md`). Cómo instalarla y jugarla está en el `README.md`.
+**La build final (#58).** Para la entrega, en *Build Settings* quedaron activas solo cinco escenas: `MainMenu` y las tres instancias. Las de prueba (`Sandbox`, `EnemyArena`, `CharroArena` y `TzitzimimeArena`) siguen en el proyecto, pero desactivadas, así que no viajan en el ejecutable ni se pueden abrir desde él. La build pesa 54 MB comprimida y, probada con Proton, corrió a 205–247 FPS de promedio y sin excepciones (ver `docs/BITACORA_RENDIMIENTO.md`). Cómo instalarla y jugarla está en el `README.md`. También hay una build para Mac (*Ánimas → Build → Mac*): un `.app` universal de 62 MB comprimido. Se comprime con la herramienta `zip` del sistema porque la de .NET borra el permiso de ejecución que la Mac necesita para abrir el juego.
 
 **Preguntas probables.**
 | Pregunta | Respuesta |
 |---|---|
 | ¿Cómo se genera el ejecutable? | Con el menú *Ánimas → Build → Windows (demo)*, que llama a `BuildPipeline.BuildPlayer` con las escenas de *Build Settings*. Se guarda con la fecha, para tener una build por cada demo. |
 | ¿Por qué las escenas de prueba no están en el ejecutable? | Solo sirven para probar enemigos sueltos durante el desarrollo. Si se incluyen, pesan más y el jugador no las necesita. Se desactivan en *Build Settings* en vez de borrarlas para poder seguir usándolas en el Editor. |
-| ¿Corre en Mac? | El `.exe` no. Unity puede generar una versión para Mac con el módulo *Mac Build Support*, pero no se instaló porque la entrega es para Windows. |
+| ¿Corre en Mac? | El `.exe` no, pero hay una versión para Mac: *Ánimas → Build → Mac* genera un `.app` universal (Intel y Apple Silicon). Unity la compila desde Linux con el módulo *Mac Build Support (Mono)*; el código del juego es el mismo, solo cambia la plataforma de destino. |
+| ¿Por qué la Mac pide permiso para abrirlo? | Porque no está firmado por Apple; eso requiere una cuenta de desarrollador de pago. Se abre con clic derecho → Abrir. |
 | ¿Por qué medir en la build y no en el Profiler del Editor? | El Editor gasta recursos en sí mismo y limita a 60 FPS; la build es lo que juega el usuario. El Profiler sirve para buscar qué es lento, pero aquí nada lo era. |
 | ¿Qué es el "1 % más lento"? | Se ordenan los cuadros de más lento a más rápido y se toma el 1 % peor. Un promedio alto con un 1 % bajo significa tirones. |
 | ¿Las luces de veladoras y antorchas no pesan? | Hay de 12 a 25 por nivel, pero URP solo calcula 4 por objeto y únicamente 2 proyectan sombra. |

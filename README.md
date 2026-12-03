@@ -2,10 +2,17 @@
 
 Juego de terror en primera persona para un jugador, hecho en Unity para la integradora de Videojuegos. El Padre Anselmo Quiroz, un exorcista retirado, tiene que escapar de tres lugares malditos de México: Xochimilco (La Llorona), una hacienda del Bajío (el Charro Negro) y un ex-convento (la Tzitzimime). Entrega a mediados de diciembre de 2026.
 
-## Cómo jugar (ejecutable para Windows)
-1. Descomprime `AnimasMexicanas_<fecha>.zip` en cualquier carpeta.
-2. Abre `AnimasMexicanas.exe`. No necesita instalación.
-3. Requisitos: Windows 10 u 11 de 64 bits y una tarjeta de video con DirectX 11.
+## Cómo jugar (Windows y Mac)
+No se instala: se descomprime y se abre. Copia el `.zip` a la memoria USB y descomprímelo en la computadora donde se va a jugar (en la Mac, si se copia la carpeta `.app` ya descomprimida a una USB formateada en Windows, pierde el permiso para abrirse).
+
+| | Windows | Mac |
+|---|---|---|
+| Archivo | `Builds/Windows/AnimasMexicanas_<fecha>.zip` (55 MB) | `Builds/Mac/AnimasMexicanas_<fecha>.zip` (62 MB) |
+| Se abre con | `AnimasMexicanas.exe` | `AnimasMexicanas.app` |
+| Requisitos | Windows 10 u 11 de 64 bits, tarjeta con DirectX 11 | macOS 12 o superior, Intel o Apple Silicon |
+| La primera vez | Si aparece "Windows protegió su PC": **Más información → Ejecutar de todas formas** | Si macOS lo bloquea: **clic derecho → Abrir → Abrir**, o en **Configuración del Sistema → Privacidad y seguridad → Abrir de todos modos** |
+
+El aviso sale porque el juego no está firmado por Microsoft ni por Apple (firmarlo cuesta una cuenta de desarrollador de pago); no es un error.
 
 Controles: WASD mover · mouse cámara · Shift correr · Ctrl agacharse · clic izquierdo atacar o disparar · clic derecho apuntar · C recargar · Q o rueda cambiar de arma · F interactuar · R rezar (mantener) · E linterna · 1–4 objetos rápidos · Tab inventario · Esc pausa.
 
