@@ -8,6 +8,8 @@
    - `AnimasMexicanas_<fecha>/`: la carpeta del juego. Se abre con `AnimasMexicanas.exe`.
    - `AnimasMexicanas_<fecha>.zip`: la misma carpeta comprimida, para copiarla a otra computadora.
 
+Solo se compilan las escenas activas en *Build Settings*: `MainMenu` y las tres instancias. Las de `Scenes/Test/` están desactivadas para que no viajen en el ejecutable.
+
 `Builds/` no se sube a git. Cada build se guarda con su fecha, así que se puede comparar una demo con otra. También existe **Ánimas → Build → Linux**.
 
 ## Probar el rendimiento
