@@ -10,7 +10,13 @@
 
 Solo se compilan las escenas activas en *Build Settings*: `MainMenu` y las tres instancias. Las de `Scenes/Test/` están desactivadas para que no viajen en el ejecutable.
 
-`Builds/` no se sube a git. Cada build se guarda con su fecha, así que se puede comparar una demo con otra. También existe **Ánimas → Build → Linux**.
+`Builds/` no se sube a git. Cada build se guarda con su fecha, así que se puede comparar una demo con otra. También existen **Ánimas → Build → Mac** y **Ánimas → Build → Linux**.
+
+## Build de Mac
+- Necesita el módulo **Mac Build Support (Mono)** (694 MB): `unity install-modules -e 6000.3.27f1 -m mac-mono --accept-eula`. Después hay que reiniciar Unity.
+- Genera un `.app` universal (Intel y Apple Silicon) para macOS 12 o superior, en `Builds/Mac/`. La primera vez tarda unos 11 minutos, porque compila los shaders para Metal.
+- El `.zip` se hace con la herramienta `zip` del sistema y no con la de .NET, porque esta última borra el permiso de ejecución y la Mac ya no puede abrir el juego.
+- No está firmada por Apple: la primera vez se abre con clic derecho → Abrir.
 
 ## Probar el rendimiento
 Abre la build desde una terminal con el argumento `-benchmark`:
